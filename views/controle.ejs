@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Controle</title>
+  </head>
+  <body>
+    <h1>Controle</h1>
+
+    <table
+      style="
+        border: 1px solid black;
+        border-collapse: collapse;
+        text-align: left;
+      "
+    >
+      <thead>
+        <tr style="background-color: lightgray">
+          <th style="border: 1px solid black; padding: 0.5rem">Module</th>
+          <th style="border: 1px solid black; padding: 0.5rem">État</th>
+          <th style="border: 1px solid black; padding: 0.5rem">Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="border: 1px solid black; padding: 0.5rem">1</td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <strong><%= moduleStates[1] %></strong>
+          </td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <a href="/module/1">Changer l'état</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border: 1px solid black; padding: 0.5rem">2</td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <strong><%= moduleStates[2] %></strong>
+          </td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <a href="/module/2">Changer l'état</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border: 1px solid black; padding: 0.5rem">3</td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <strong><%= moduleStates[3] %></strong>
+          </td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <a href="/module/3">Changer l'état</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border: 1px solid black; padding: 0.5rem">4</td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <strong><%= moduleStates[4] %></strong>
+          </td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <a href="/module/4">Changer l'état</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border: 1px solid black; padding: 0.5rem">5</td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <strong><%= moduleStates[5] %></strong>
+          </td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <a href="/module/5">Changer l'état</a>
+          </td>
+        </tr>
+
+        <tr>
+          <td style="border: 1px solid black; padding: 0.5rem">6</td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <strong><%= moduleStates[6] %></strong>
+          </td>
+          <td style="border: 1px solid black; padding: 0.5rem">
+            <a href="/module/6">Changer l'état</a>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <nav>
+      <ul style="list-style: none; padding: 0">
+        <li style="margin-bottom: 0.5rem"><a href="/">Accueil</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/contact">Contact</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/reset">Reset</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/controle">Controle</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/module/1">Module 1</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/module/2">Module 2</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/module/3">Module 3</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/module/4">Module 4</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/module/5">Module 5</a></li>
+        <li style="margin-bottom: 0.5rem"><a href="/module/6">Module 6</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>
