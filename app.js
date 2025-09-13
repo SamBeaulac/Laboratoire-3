@@ -1,3 +1,9 @@
+/*
+  Laboratoire 3
+  Auteur : Samuel Beaulac
+  Dernière mise à jour : 12/09/25
+*/
+
 const express = require("express"); // importe le module express
 const app = express(); // création d'une application express
 const port = 8080; // défini le # de port
